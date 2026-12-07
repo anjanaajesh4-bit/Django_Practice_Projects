@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/token/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\": \"rahul\",\r
+
+    \    \"password\": \"Rahul@12345\"\r
+
+    }"
+order: 2930186827669494

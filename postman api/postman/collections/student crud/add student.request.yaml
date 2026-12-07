@@ -1,0 +1,1009 @@
+$kind: http-request
+url: http://127.0.0.1:8000/students/
+method: POST
+body:
+  type: json
+  content: "[\r
+
+    \  {\r
+
+    \    \"name\": \"Aarav Varma\",\r
+
+    \    \"email\": \"student001@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Aadhya Thomas\",\r
+
+    \    \"email\": \"student002@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Aarush Patel\",\r
+
+    \    \"email\": \"student003@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Aanya Reddy\",\r
+
+    \    \"email\": \"student004@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Abhinav Mathew\",\r
+
+    \    \"email\": \"student005@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Ananya Singh\",\r
+
+    \    \"email\": \"student006@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Aditya Sharma\",\r
+
+    \    \"email\": \"student007@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Anika George\",\r
+
+    \    \"email\": \"student008@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Akash Bose\",\r
+
+    \    \"email\": \"student009@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Amaya Iyer\",\r
+
+    \    \"email\": \"student010@example.com\",\r
+
+    \    \"age\": 19\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Arjun Kurup\",\r
+
+    \    \"email\": \"student011@example.com\",\r
+
+    \    \"age\": 26\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Avani Nair\",\r
+
+    \    \"email\": \"student012@example.com\",\r
+
+    \    \"age\": 20\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Aryan Das\",\r
+
+    \    \"email\": \"student013@example.com\",\r
+
+    \    \"age\": 27\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Bhavana Panicker\",\r
+
+    \    \"email\": \"student014@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Ashwin Menon\",\r
+
+    \    \"email\": \"student015@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Diya Kumar\",\r
+
+    \    \"email\": \"student016@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Bharath Rao\",\r
+
+    \    \"email\": \"student017@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Devika Pillai\",\r
+
+    \    \"email\": \"student018@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Charan Joseph\",\r
+
+    \    \"email\": \"student019@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Divya Shetty\",\r
+
+    \    \"email\": \"student020@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Darshan Varma\",\r
+
+    \    \"email\": \"student021@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Esha Thomas\",\r
+
+    \    \"email\": \"student022@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Deepak Patel\",\r
+
+    \    \"email\": \"student023@example.com\",\r
+
+    \    \"age\": 19\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Fathima Reddy\",\r
+
+    \    \"email\": \"student024@example.com\",\r
+
+    \    \"age\": 26\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Gokul Mathew\",\r
+
+    \    \"email\": \"student025@example.com\",\r
+
+    \    \"age\": 20\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Gauri Singh\",\r
+
+    \    \"email\": \"student026@example.com\",\r
+
+    \    \"age\": 27\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Hari Sharma\",\r
+
+    \    \"email\": \"student027@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Gayathri George\",\r
+
+    \    \"email\": \"student028@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Ishan Bose\",\r
+
+    \    \"email\": \"student029@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Hema Iyer\",\r
+
+    \    \"email\": \"student030@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Jatin Kurup\",\r
+
+    \    \"email\": \"student031@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Ira Nair\",\r
+
+    \    \"email\": \"student032@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Karthik Das\",\r
+
+    \    \"email\": \"student033@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Janvi Panicker\",\r
+
+    \    \"email\": \"student034@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Krishna Menon\",\r
+
+    \    \"email\": \"student035@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Kavya Kumar\",\r
+
+    \    \"email\": \"student036@example.com\",\r
+
+    \    \"age\": 19\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Lokesh Rao\",\r
+
+    \    \"email\": \"student037@example.com\",\r
+
+    \    \"age\": 26\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Keerthana Pillai\",\r
+
+    \    \"email\": \"student038@example.com\",\r
+
+    \    \"age\": 20\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Manu Joseph\",\r
+
+    \    \"email\": \"student039@example.com\",\r
+
+    \    \"age\": 27\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Lakshmi Shetty\",\r
+
+    \    \"email\": \"student040@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Nikhil Varma\",\r
+
+    \    \"email\": \"student041@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Meera Thomas\",\r
+
+    \    \"email\": \"student042@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Naveen Patel\",\r
+
+    \    \"email\": \"student043@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Maya Reddy\",\r
+
+    \    \"email\": \"student044@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Pranav Mathew\",\r
+
+    \    \"email\": \"student045@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Nandana Singh\",\r
+
+    \    \"email\": \"student046@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Rahul Sharma\",\r
+
+    \    \"email\": \"student047@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Neha George\",\r
+
+    \    \"email\": \"student048@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Rohan Bose\",\r
+
+    \    \"email\": \"student049@example.com\",\r
+
+    \    \"age\": 19\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Nila Iyer\",\r
+
+    \    \"email\": \"student050@example.com\",\r
+
+    \    \"age\": 26\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Sanjay Kurup\",\r
+
+    \    \"email\": \"student051@example.com\",\r
+
+    \    \"age\": 20\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Pooja Nair\",\r
+
+    \    \"email\": \"student052@example.com\",\r
+
+    \    \"age\": 27\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Siddharth Das\",\r
+
+    \    \"email\": \"student053@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Priya Panicker\",\r
+
+    \    \"email\": \"student054@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Surya Menon\",\r
+
+    \    \"email\": \"student055@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Riya Kumar\",\r
+
+    \    \"email\": \"student056@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Varun Rao\",\r
+
+    \    \"email\": \"student057@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Sana Pillai\",\r
+
+    \    \"email\": \"student058@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Vivek Joseph\",\r
+
+    \    \"email\": \"student059@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Sara Shetty\",\r
+
+    \    \"email\": \"student060@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Yash Varma\",\r
+
+    \    \"email\": \"student061@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Shreya Thomas\",\r
+
+    \    \"email\": \"student062@example.com\",\r
+
+    \    \"age\": 19\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Ajay Patel\",\r
+
+    \    \"email\": \"student063@example.com\",\r
+
+    \    \"age\": 26\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Sneha Reddy\",\r
+
+    \    \"email\": \"student064@example.com\",\r
+
+    \    \"age\": 20\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Anand Mathew\",\r
+
+    \    \"email\": \"student065@example.com\",\r
+
+    \    \"age\": 27\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Swathi Singh\",\r
+
+    \    \"email\": \"student066@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Biju Sharma\",\r
+
+    \    \"email\": \"student067@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Tanvi George\",\r
+
+    \    \"email\": \"student068@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Chandru Bose\",\r
+
+    \    \"email\": \"student069@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Uma Iyer\",\r
+
+    \    \"email\": \"student070@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Dinesh Kurup\",\r
+
+    \    \"email\": \"student071@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Vaishnavi Nair\",\r
+
+    \    \"email\": \"student072@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Ebin Das\",\r
+
+    \    \"email\": \"student073@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Zara Panicker\",\r
+
+    \    \"email\": \"student074@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Farhan Menon\",\r
+
+    \    \"email\": \"student075@example.com\",\r
+
+    \    \"age\": 19\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Aparna Kumar\",\r
+
+    \    \"email\": \"student076@example.com\",\r
+
+    \    \"age\": 26\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"George Rao\",\r
+
+    \    \"email\": \"student077@example.com\",\r
+
+    \    \"age\": 20\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Anjali Pillai\",\r
+
+    \    \"email\": \"student078@example.com\",\r
+
+    \    \"age\": 27\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Joel Joseph\",\r
+
+    \    \"email\": \"student079@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Amrutha Shetty\",\r
+
+    \    \"email\": \"student080@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Kevin Varma\",\r
+
+    \    \"email\": \"student081@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Athira Thomas\",\r
+
+    \    \"email\": \"student082@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Midhun Patel\",\r
+
+    \    \"email\": \"student083@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Malavika Reddy\",\r
+
+    \    \"email\": \"student084@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Nithin Mathew\",\r
+
+    \    \"email\": \"student085@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Parvathy Singh\",\r
+
+    \    \"email\": \"student086@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Rakesh Sharma\",\r
+
+    \    \"email\": \"student087@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Reshma George\",\r
+
+    \    \"email\": \"student088@example.com\",\r
+
+    \    \"age\": 19\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Sreejith Bose\",\r
+
+    \    \"email\": \"student089@example.com\",\r
+
+    \    \"age\": 26\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Sreya Iyer\",\r
+
+    \    \"email\": \"student090@example.com\",\r
+
+    \    \"age\": 20\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Thomas Kurup\",\r
+
+    \    \"email\": \"student091@example.com\",\r
+
+    \    \"age\": 27\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Theertha Nair\",\r
+
+    \    \"email\": \"student092@example.com\",\r
+
+    \    \"age\": 21\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Unni Das\",\r
+
+    \    \"email\": \"student093@example.com\",\r
+
+    \    \"age\": 28\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Veda Panicker\",\r
+
+    \    \"email\": \"student094@example.com\",\r
+
+    \    \"age\": 22\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Vinay Menon\",\r
+
+    \    \"email\": \"student095@example.com\",\r
+
+    \    \"age\": 29\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Yamuna Kumar\",\r
+
+    \    \"email\": \"student096@example.com\",\r
+
+    \    \"age\": 23\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Abel Rao\",\r
+
+    \    \"email\": \"student097@example.com\",\r
+
+    \    \"age\": 30\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Akhila Pillai\",\r
+
+    \    \"email\": \"student098@example.com\",\r
+
+    \    \"age\": 24\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Basil Joseph\",\r
+
+    \    \"email\": \"student099@example.com\",\r
+
+    \    \"age\": 18\r
+
+    \  },\r
+
+    \  {\r
+
+    \    \"name\": \"Nayana Shetty\",\r
+
+    \    \"email\": \"student100@example.com\",\r
+
+    \    \"age\": 25\r
+
+    \  }\r
+
+    ]"
+order: 1791780012737
